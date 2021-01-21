@@ -1,5 +1,7 @@
 Welcome to the Biometric-Iris-Recognition-System-with-python wiki!
 
+!This project was conducted during university studies in colaboration with a colleague Badoi Ionut-Robert. You can find him at badoi_ionut22@yahoo.com
+
 ****Abstract~ In a biometric system a person is identified automatically by processing the unique features possessed by an individual. Iris recognition is one of the most accurate biometric detection system used today, because the iris patterns are highly distinctive with a high degree of freedom and are relatively stable over time. The iris recognition system captures an image of a person's eye, the iris in the image is then intended for segmentation and normalization, processes necessary to extract its features. Image characteristics, such as varying levels of pigmentation, brightness, contrast, overlapping eyelids or/and eyelashes over the iris and environmental circumstances, make iris segmentation a difficult task. Some major applications for this technology are related to security: access security, passport substituting, login procedure. This paper presents an idea of an iris recognition system used to detect the features of the human iris and also its performance as a biometric identification method.****
 ****
 
